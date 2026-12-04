@@ -3,6 +3,8 @@ import { ChevronRight } from 'lucide-react'
 import { useRef } from 'react'
 import project1 from '../assets/project1.png'
 import P1 from '../assets/P1.png'
+import ProjectFire from '../assets/ProjectFire.png'
+import ProjectGarlanding from '../assets/ProjectGarlanding.png'
 
 
 const Projects = () => {
@@ -18,14 +20,14 @@ const Projects = () => {
         },
         {
             id: 2,
-            image: project1,
+            image: ProjectFire,
             title: '3D Portfolio',
             desc: 'lgddhd hdhddhd gdgdgdgd ddydydyd gdggdgd gdggdgd hdhd dhd dhd dhd',
             tags: ['React', 'Tailwincss', 'Framer Motion']
         },
         {
             id: 3,
-            image: project1,
+            image: ProjectGarlanding,
             title: '3D Portfolio',
             desc: 'lgddhd hdhddhd gdgdgdgd ddydydyd gdggdgd gdggdgd hdhd dhd dhd dhd',
             tags: ['React', 'Tailwincss', 'Framer Motion']
