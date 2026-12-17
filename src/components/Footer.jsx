@@ -1,5 +1,3 @@
-import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react'
-
 const Footer = () => {
 	
 	return (

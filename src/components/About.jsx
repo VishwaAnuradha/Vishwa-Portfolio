@@ -1,4 +1,3 @@
-import React from 'react'
 import Portfolio1 from "../assets/Portfolio1.png";
 import { ArrowRight } from 'lucide-react';
 

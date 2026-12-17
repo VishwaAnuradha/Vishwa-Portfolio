@@ -1,5 +1,4 @@
 import { Layout } from 'lucide-react'
-import React from 'react'
 import { motion } from 'framer-motion'
 
 const Skills = () => {

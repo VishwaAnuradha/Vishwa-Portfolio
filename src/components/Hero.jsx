@@ -1,6 +1,6 @@
 import { Download, Mail } from 'lucide-react'
 import { FaInstagram, FaGithub, FaTiktok, FaYoutube } from 'react-icons/fa'
-import Portfolio1 from "../assets/Portfolio1.png";
+import Vishwa from "../assets/Vishwa.png";
 
 // Put your CV PDF inside the /public folder, e.g. public/Sanjaya Vishwa Anuradha CV.pdf
 const cvUrl = 'Sanjaya Vishwa Anuradha CV.pdf'
@@ -82,10 +82,10 @@ const Hero = () => {
                                 </a>
                             </div>
                         </div>
-                        <div className="lg:w-1/2 w-full max-w-7xl lg:max-w-3xl flex justify-center relative"
+                        <div className="lg:w-1/2 w-full flex justify-center relative"
                             data-aos="fade-left">
-                                <div className='relative'>
-                                    <img src={Portfolio1} alt="Portfolio1" className="w-full lg:w-7xl h-full object-cover 
+                                <div className='relative w-72 sm:w-80 md:w-96 lg:w-[440px]'>
+                                    <img src={Vishwa} alt="Sanjaya Vishwa" className="w-full h-auto object-cover 
                                     transform hover:scale-105 transition
                                     duration-500" />
 
